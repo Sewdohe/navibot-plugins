@@ -140,6 +140,29 @@
                 "admin"
             ],
             "url": "https://raw.githubusercontent.com/Sewdohe/navibot-plugins/main/plugins/bot_status.lua"
+        },
+        {
+            "id": "modlog",
+            "name": "Mod Log",
+            "description": "Logs message edits (before and after), deletes, joins and leaves to a staff channel. Requires NaviBot v1.2.0+.",
+            "author": "sewdohe",
+            "version": "1.0.0",
+            "tags": [
+                "moderation",
+                "logging"
+            ],
+            "url": "https://raw.githubusercontent.com/Sewdohe/navibot-plugins/main/plugins/modlog.lua"
+        },
+        {
+            "id": "help",
+            "name": "Help",
+            "description": "Adds /help, which lists every installed command grouped by plugin.",
+            "author": "sewdohe",
+            "version": "1.0.0",
+            "tags": [
+                "utility"
+            ],
+            "url": "https://raw.githubusercontent.com/Sewdohe/navibot-plugins/main/plugins/help.lua"
         }
     ]
 }
